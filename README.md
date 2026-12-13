@@ -23,13 +23,17 @@ After all, this website provides the latest information on the dataset.
   pages   = {1941--1958},
   year    = {2025},
   doi     = {10.1177/02783649251329048},
-  url     = {https://doi.org/10.1177/02783649251329048},
-  eprint  = {https://doi.org/10.1177/02783649251329048}
+  url     = {https://doi.org/10.1177/02783649251329048}
 }
 
 ```
 
 ## Changelog
+
+- 2026-12:
+  * upload the zed2i color images
+  * update the zed2i msg timestamps so that all zed2i msgs are assumed to be stamped by the same zed2 clock,
+  and these timestamps are shifted by the same time offset between the zed2i imu and INS data.
 
 - 2025-7:
   * fix the poses of the basement TLS scans. Fortunately, these inaccurate poses do not affect the reference trajectory generation as these scans are not used as TLS references.
@@ -76,11 +80,12 @@ I am so grateful to the hosting service by zenodo.
 
 ## Quick start
 
-**The dataset can be downloaded from either 
-[OneDrive](https://1drv.ms/f/c/60208caf9367dbb1/ErHbZ5OvjCAggGAHDQAAAAABCBUW1vutI7GYt95u7EB-Mg)
-or [Baidu Netdisk(百度网盘)](https://pan.baidu.com/s/1wLjt2fIn5EDescEgf3D7gQ) 提取码: 3141**.
+Download the zipped ROS bags and sensor folders from OneDrive in two parts:
 
-We provided zipped rosbags and zipped data folders.
+- [Part 1: 20230920–20240113 (34 sequences)](https://1drv.ms/f/c/60208caf9367dbb1/IgCx22eTr4wgIIBgBw0AAAAAAQgVFtb7rSOxmLfebuxAfjI)
+- [Part 2: 20240115–20240123 (10 sequences, including `20240116_eve`)](https://1drv.ms/f/c/40f9921f00d94150/IgAxAailPXjnRIO0tkzjU7xHAWMXQlCQjT7C0xwbfYZ-1Io)
+
+[Baidu Netdisk (百度网盘)](https://pan.baidu.com/s/1wLjt2fIn5EDescEgf3D7gQ) (提取码: 3141) is also available.
 
 The 44 sequences of our dataset are repeatedly collected at 8 places with three platforms in diverse weather/lighting conditions. The place shorthands bc=basketball court, sl=starlake, ss=software school, if=info faculty, iaf=info and arts faculty, iaef=info, arts, and engineering faculty, st=starlake tower, 81r=August 1 road. The platforms H=handheld, E=ebike, S=SUV. The weather and lighting condition is clear and daytime unless specified. Different to other sequences of the info and arts faculty, the 20240113/2 sequence's route is anticlockwise.
 
